@@ -1,0 +1,21 @@
+#!/bin/bash
+#PBS -q copyq
+#PBS -l ncpus=1
+#PBS -l mem=16GB
+#PBS -l jobfs=20GB
+#PBS -l walltime=10:00:00
+#PBS -l wd
+#PBS -N bench_setup
+#PBS -j oe
+
+# One-off setup on NCI Gadi. From the repository folder,
+#   qsub -P <project> -l storage=scratch/<project> -v PROJECT=<project> jobs/gadi/setup.pbs
+# copyq is used because Gadi compute nodes have no internet. Pulls the container,
+# installs the pinned packages and builds CmdStan. The log ends with SETUP OK.
+# A 100 MB jobfs is not enough for the package builds; 20 GB is plenty.
+source jobs/gadi/env.sh
+export TMPDIR=$PBS_JOBFS
+if [ ! -f "$SIF" ]; then
+  singularity pull "$SIF" docker://rocker/r-ver:4.6.1
+fi
+$RSCRIPT container/setup_packages.R

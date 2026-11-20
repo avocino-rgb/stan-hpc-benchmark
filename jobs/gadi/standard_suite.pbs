@@ -1,0 +1,18 @@
+#!/bin/bash
+#PBS -q normal
+#PBS -l ncpus=48
+#PBS -l mem=190GB
+#PBS -l jobfs=10GB
+#PBS -l walltime=02:00:00
+#PBS -l wd
+#PBS -N stan_bench_lite
+#PBS -j oe
+
+# Standard suite (R/bench_stan_lite.R) on one whole 48-core Gadi node.
+#   qsub -P <project> -l storage=scratch/<project> -v PROJECT=<project> jobs/gadi/standard_suite.pbs
+# Took 23 minutes and 36 SU on a Cascade Lake node (2 SU per core-hour, whole node).
+# Results go to ~/stan_bench_lite/results.
+source jobs/gadi/env.sh
+export SLURM_CPUS_PER_TASK=$PBS_NCPUS   # the script reads its core count from here
+echo "Node $(hostname)  cores $PBS_NCPUS"
+$RSCRIPT R/bench_stan_lite.R

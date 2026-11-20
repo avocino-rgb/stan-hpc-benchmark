@@ -1,0 +1,40 @@
+#!/bin/bash
+#PBS -q normal
+#PBS -l ncpus=48
+#PBS -l mem=190GB
+#PBS -l jobfs=10GB
+#PBS -l walltime=03:30:00
+#PBS -l wd
+#PBS -N bench_packing
+#PBS -j oe
+
+# Packing test. Runs the same fits 1, 4 and 12 at a time on one whole node,
+# one level after another, so nothing else shares the node. Each fit uses
+# 4 cores. Placement is by NUMA domain (1 per domain at 4 fits, 3 per domain at 12).
+#
+# FIT_SCRIPT is an R script that takes a replication number and runs one fit.
+# The research model used for the published results is not yet in this
+# repository; any one-fit script works, for example a wrapper around
+# R/bench_stan_lite.R. From the repository folder,
+#   qsub -P <project> -l storage=scratch/<project> \
+#        -v PROJECT=<project>,FIT_SCRIPT=<script.R> jobs/gadi/packing_test.pbs
+module load nci-parallel/1.0.0a
+source jobs/gadi/env.sh
+: "${FIT_SCRIPT:?set FIT_SCRIPT}"
+base=/scratch/$PROJECT/$USER/bench_runs/packing
+
+run_level () {
+  n=$1; ppr=$2; reps=$3
+  out=$base/n$n; mkdir -p "$out/logs"
+  cmds=$out/cmds.txt; : > "$cmds"
+  for r in $reps; do
+    echo "cd $PBS_O_WORKDIR && source jobs/gadi/env.sh && BENCH_OUT=$out \$RSCRIPT $FIT_SCRIPT $r > $out/logs/task_$r.log 2>&1" >> "$cmds"
+  done
+  echo "Level $n fits at once, started $(date)"
+  mpirun -np "$n" --map-by ppr:$ppr:NUMA:PE=4 nci-parallel --input-file "$cmds" --timeout 10000
+  echo "Level $n finished $(date)"
+}
+
+run_level 1  1 "8"
+run_level 4  1 "8 9 10 1"
+run_level 12 3 "1 2 3 4 5 6 7 8 9 10 11 12"
