@@ -1,0 +1,7 @@
+setting,rep,physical_cores_per_fit,fit_s
+default_4_cpus,8,2,4427.6
+default_4_cpus,9,2,4562.6
+default_4_cpus,10,2,2164.5
+nomultithread,8,4,3531
+nomultithread,9,4,2768
+nomultithread,10,4,3431

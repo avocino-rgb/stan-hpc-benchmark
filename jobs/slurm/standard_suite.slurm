@@ -8,7 +8,8 @@
 #SBATCH --time=03:00:00
 #SBATCH --output=%x_%j.out
 
-# Standard suite (R/bench_stan_lite.R) on 16 physical cores of a Slurm node.
+# Standard suite (R/bench_stan_lite.R) on 16 CPUs of a Slurm node. On nodes with
+# 2 threads per core that is 8 physical cores; add --hint=nomultithread for 16.
 # Add --partition for your cluster. From the repository folder,
 #   sbatch jobs/slurm/standard_suite.slurm
 # Results go to ~/stan_bench_lite/results.

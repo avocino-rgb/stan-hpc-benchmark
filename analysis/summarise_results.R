@@ -31,3 +31,10 @@ p$fits_per_node_hour <- round(3600 / p$fit_seconds * p$fits_at_once, 1)
 print(p, row.names = FALSE)
 r8 <- pk$fit_seconds[pk$rep == 8][order(pk$fits_at_once[pk$rep == 8])]
 cat("Same fit (rep 8) alone, with 4, with 12:", round(r8), "s\n")
+
+# ---- Hyperthreading test on the Deakin HPC ----------------------------------------
+ht <- read.csv("results/research_model/hyperthreading_test_deakin_hpc.csv")
+cat("\nDeakin HPC, same three fits, 4 CPUs (2 physical cores) against 4 physical cores\n")
+h <- aggregate(fit_s ~ setting + physical_cores_per_fit, data = ht, FUN = median)
+h$core_seconds_per_fit <- h$fit_s * h$physical_cores_per_fit
+print(h, row.names = FALSE)
