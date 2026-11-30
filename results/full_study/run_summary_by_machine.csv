@@ -1,0 +1,5 @@
+machine,stage,fits,fit_hours,cpu_hours
+NCI Gadi,first fit,660,369,1476
+Deakin Central HPC,first fit,3733,3987,15948
+Deakin Central HPC,refit at twice the iterations,386,734,2936
+All,all,4779,5090,20360

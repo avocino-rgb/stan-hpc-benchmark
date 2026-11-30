@@ -26,6 +26,24 @@ Every machine used brms 2.23.0, cmdstanr 0.9.0 and CmdStan 2.36.0. Each fit runs
 - A Slurm "CPU" may be a hyperthread. With `--hint=nomultithread` each Deakin HPC fit got 4 physical cores and ran about 23% faster (median 3,431 s against 4,428 s on the same three fits), but used twice the physical cores. For throughput the default is better; for turnaround on a few fits, ask for physical cores.
 - The same container gave identical posterior means on both HPC systems. The laptop agreed with them within 0.1 posterior SDs.
 
+## A full study in practice
+
+The research model was then used for a full simulation study of 4,400 fits plus 386 refits at twice the iterations. Replications 1 to 15 ran on Gadi, 12 fits per node, and the rest on the Deakin Central HPC as a Slurm array, 20 fits at a time.
+
+| | Fits | Fit-hours | CPU-hours |
+|---|---|---|---|
+| NCI Gadi, first fits | 660 | 369 | 1,476 |
+| Deakin Central HPC, first fits | 3,733 | 3,987 | 15,948 |
+| Deakin Central HPC, refits | 386 | 734 | 2,936 |
+| All | 4,779 | 5,090 | 20,360 |
+
+- On the Deakin HPC the work took about 11 days of elapsed time at 20 fits at a time. Gadi took 31.8 node-hours (3,047 service units) for its share.
+- The six model variants ranged from a median of 14 minutes per fit for the linear model to 81 minutes for the largest nonlinear model, and up to about 2.5 hours in the hardest design.
+- 7 fits stopped at a 6-hour time limit and 386 needed a refit. Budget for both. A refit at twice the iterations took 1.5 to 3 times as long as a typical first fit, since the fits that fail are the hard ones.
+- Gadi's billing matched the measured fit time closely (1,476 CPU-hours of fitting against 1,524 core-hours charged), so packed nodes wasted little.
+
+The files are in `results/full_study/`.
+
 `analysis/summarise_results.R` reproduces these figures from the files in `results/`.
 
 ## What is here
@@ -37,6 +55,7 @@ Every machine used brms 2.23.0, cmdstanr 0.9.0 and CmdStan 2.36.0. Each fit runs
 | `jobs/gadi/` | PBS jobs for NCI Gadi. Setup, standard suite, and the 1, 4 and 12 fits per node packing test. |
 | `jobs/slurm/` | Slurm jobs for a university cluster. Setup, standard suite, and an array job for many independent fits. |
 | `results/standard_suite/` | Standard suite results for the three machines. |
+| `results/full_study/` | Run time of the full simulation study by machine, and by model variant on the Deakin HPC. |
 | `results/research_model/` | Seconds per fit for 10 matched fits of the research model on each machine, the packing test, and the hyperthreading test. |
 | `analysis/` | Script that summarises the results. |
 
