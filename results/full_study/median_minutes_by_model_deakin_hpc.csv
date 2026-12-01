@@ -1,7 +1,7 @@
-model,description,first_fits,median_min_first_fit,refits,median_min_refit,fit_hours
-A,linear mean with random level and scale,680,14,90,29,204
-B,nonlinear decay with random level and scale (independent),340,37,34,121,350
-C,nonlinear decay with random level and elevation (no random scale),680,38,144,102,975
-D,nonlinear decay with random level and scale (correlated),673,63,60,91,1052
-E,nonlinear decay with three correlated random effects,680,72,21,136,1039
-F,nonlinear decay with three random effects (elevation uncorrelated),680,81,37,129,1102
+model,first_fits,median_min_first_fit
+A,680,14
+B,340,37
+C,680,38
+D,673,63
+E,680,72
+F,680,81
