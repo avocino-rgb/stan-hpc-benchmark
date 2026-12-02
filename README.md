@@ -28,7 +28,7 @@ Every machine used brms 2.23.0, cmdstanr 0.9.0 and CmdStan 2.36.0. Each fit runs
 
 ## A full study in practice
 
-The research model was then used for a full simulation study of 4,400 fits plus 386 refits at twice the iterations. Replications 1 to 15 ran on Gadi, 12 fits per node, and the rest on the Deakin Central HPC as a Slurm array, 20 fits at a time.
+The research model was then used for a full simulation study of 4,400 fits plus 387 refits at twice the iterations (386 with a recorded time). Replications 1 to 15 ran on Gadi, 12 fits per node, and the rest on the Deakin Central HPC as a Slurm array, 20 fits at a time.
 
 | | Fits | Fit-hours | CPU-hours |
 |---|---|---|---|
@@ -39,10 +39,14 @@ The research model was then used for a full simulation study of 4,400 fits plus 
 
 - On the Deakin HPC the work took about 11 days of elapsed time at 20 fits at a time. Gadi took 31.8 node-hours (3,047 service units) for its share.
 - The six model variants ranged from a median of 14 minutes per fit for the linear model to 81 minutes for the largest nonlinear model, and up to about 2.5 hours in the hardest design.
-- 7 fits stopped at a 6-hour time limit and 386 needed a refit. Budget for both. A refit at twice the iterations took 1.5 to 3 times as long as a typical first fit, since the fits that fail are the hard ones.
+- 7 fits stopped at a 6-hour time limit and 387 needed a refit. Budget for both. A refit at twice the iterations took 1.5 to 3 times as long as a typical first fit, since the fits that fail are the hard ones.
 - Gadi's billing matched the measured fit time closely (1,476 CPU-hours of fitting against 1,524 core-hours charged), so packed nodes wasted little.
 
-The files are in `results/full_study/`.
+- **Forecasting the workload.** Using 5 replications per condition (44 conditions, 220 fits) as a pilot, a simple forecast (mean fit time plus expected refits, divided by fits at once) predicted the remaining 3,520 fits within 1%, 4,452 against 4,407 fit-hours. Over 500 random pilots the ratio of forecast to observed had a median of 1.00, with 90% between 0.92 and 1.09. Single conditions were much less reliable (ratios 0.56 to 2.15), because 5 fits rarely catch convergence failures. Forecast the whole study, not single conditions.
+- **Where the calendar time went.** The Deakin share took 11.2 days and the 20 slots were busy 88% of the time. Other users barely delayed it, since jobs started within seconds. The idle 12% came from splitting the study into four arrays with separate limits, and from one 15-hour pause between batches. One array with one limit, and chained follow-up jobs, would have kept the slots full.
+- **Do the machines agree?** On 10 matched fits per machine (100 parameter comparisons per pair), each difference in posterior means was compared with the pair's combined Monte Carlo error. The two clusters, same container and seeds, gave identical results. The laptop agreed with them within Monte Carlo error, with 97 of 100 comparisons inside twice the combined error, against about 95 expected by chance.
+
+The files are in `results/full_study/` and `results/research_model/agreement_pair_tests.csv`. Models are labelled A to F and conditions by number.
 
 `analysis/summarise_results.R` reproduces these figures from the files in `results/`.
 
@@ -50,7 +54,7 @@ The files are in `results/full_study/`.
 
 | Folder | Contents |
 |---|---|
-| `R/` | `bench_stan_lite.R`, the standard suite. Two Stan models written directly in Stan (a nonlinear location-scale decay model and a linear mixed model), timed on compile, one fit, one chain and several fits at once. Needs only cmdstanr. |
+| `R/` | `bench_stan_lite.R`, the standard suite. Two Stan models written directly in Stan (a nonlinear location-scale model and a linear mixed model), timed on compile, one fit, one chain and several fits at once. Needs only cmdstanr. |
 | `container/` | How to build the software environment, and `setup_packages.R`, which installs the pinned versions. |
 | `jobs/gadi/` | PBS jobs for NCI Gadi. Setup, standard suite, and the 1, 4 and 12 fits per node packing test. |
 | `jobs/slurm/` | Slurm jobs for a university cluster. Setup, standard suite, and an array job for many independent fits. |

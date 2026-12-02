@@ -1,0 +1,10 @@
+item,value,unit
+calendar time (first submit to last end),269.5,hours
+calendar time,11.23,days
+jobs,4075,count
+job run time incl. compile and start-up,4762.4,hours
+slot capacity at 20 jobs at once,5390,slot-hours
+slot-hours used,4762,slot-hours
+utilization,88.3,percent
+unused while jobs were waiting (own array throttles and held jobs),311,slot-hours
+unused with nothing waiting (mostly one 15-hour pause between batches),318,slot-hours

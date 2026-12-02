@@ -1,0 +1,401 @@
+pair,rep,parameter,diff_in_posterior_sd,ess_a,ess_b,combined_mcse_in_sd,ratio,pass
+laptop vs university cluster,1,"level, mean",0.0559,1288,1228,0.0403,1.388,TRUE
+laptop vs university cluster,1,"second term, mean",0.0091,4063,4582,0.0216,0.421,TRUE
+laptop vs university cluster,1,rate,0.0251,13788,15183,0.0119,2.115,FALSE
+laptop vs university cluster,1,"log residual scale, mean",0.0153,1804,2010,0.0325,0.469,TRUE
+laptop vs university cluster,1,correlation 1,0.0242,3391,4320,0.0229,1.057,TRUE
+laptop vs university cluster,1,correlation 2,0.073,1111,969,0.0447,1.634,TRUE
+laptop vs university cluster,1,correlation 3,0.0087,2344,2271,0.0294,0.295,TRUE
+laptop vs university cluster,1,SD of level,0.0638,1440,1397,0.0379,1.683,TRUE
+laptop vs university cluster,1,SD of second term,0.024,3530,3499,0.0239,1.005,TRUE
+laptop vs university cluster,1,SD of log scale,0.0086,3049,2760,0.0262,0.327,TRUE
+laptop vs university cluster,10,"level, mean",0.0405,1279,1502,0.0382,1.061,TRUE
+laptop vs university cluster,10,"second term, mean",0.0116,4628,5132,0.0202,0.575,TRUE
+laptop vs university cluster,10,rate,0.0084,14145,15722,0.0115,0.735,TRUE
+laptop vs university cluster,10,"log residual scale, mean",0.0241,1900,2333,0.0309,0.781,TRUE
+laptop vs university cluster,10,correlation 1,0.0065,4378,5758,0.0199,0.328,TRUE
+laptop vs university cluster,10,correlation 2,0.0211,1189,956,0.0438,0.481,TRUE
+laptop vs university cluster,10,correlation 3,0.0254,2384,3418,0.0265,0.961,TRUE
+laptop vs university cluster,10,SD of level,0.0328,1248,1375,0.0391,0.841,TRUE
+laptop vs university cluster,10,SD of second term,0.0087,3857,3928,0.0226,0.384,TRUE
+laptop vs university cluster,10,SD of log scale,0.0252,3418,3318,0.0244,1.032,TRUE
+laptop vs university cluster,2,"level, mean",0.0775,1086,1221,0.0417,1.858,TRUE
+laptop vs university cluster,2,"second term, mean",0.0134,4923,5418,0.0196,0.683,TRUE
+laptop vs university cluster,2,rate,0.0103,16342,14083,0.0114,0.906,TRUE
+laptop vs university cluster,2,"log residual scale, mean",0.0268,2208,2760,0.0288,0.932,TRUE
+laptop vs university cluster,2,correlation 1,0.0185,4650,5707,0.0196,0.942,TRUE
+laptop vs university cluster,2,correlation 2,0.0332,734,814,0.0502,0.662,TRUE
+laptop vs university cluster,2,correlation 3,0.0461,2779,3219,0.0257,1.791,TRUE
+laptop vs university cluster,2,SD of level,0.0111,1367,1250,0.0393,0.281,TRUE
+laptop vs university cluster,2,SD of second term,0.0014,3514,3671,0.0236,0.061,TRUE
+laptop vs university cluster,2,SD of log scale,0.0244,3443,3567,0.0238,1.028,TRUE
+laptop vs university cluster,3,"level, mean",0.0434,928,1229,0.0431,1.008,TRUE
+laptop vs university cluster,3,"second term, mean",0.0079,4589,4491,0.0209,0.378,TRUE
+laptop vs university cluster,3,rate,0.005,12154,14060,0.0125,0.402,TRUE
+laptop vs university cluster,3,"log residual scale, mean",0.024,1651,1846,0.0333,0.719,TRUE
+laptop vs university cluster,3,correlation 1,0.0101,4417,5346,0.0203,0.495,TRUE
+laptop vs university cluster,3,correlation 2,0.0405,766,984,0.048,0.843,TRUE
+laptop vs university cluster,3,correlation 3,0.0362,2603,2896,0.0268,1.349,TRUE
+laptop vs university cluster,3,SD of level,0.0554,1086,1233,0.041,1.352,TRUE
+laptop vs university cluster,3,SD of second term,0.0111,3499,3539,0.0235,0.471,TRUE
+laptop vs university cluster,3,SD of log scale,0.0013,2764,2731,0.027,0.047,TRUE
+laptop vs university cluster,4,"level, mean",0.0541,1185,1261,0.0398,1.357,TRUE
+laptop vs university cluster,4,"second term, mean",0.0025,5138,5407,0.0195,0.126,TRUE
+laptop vs university cluster,4,rate,0.0032,12889,14401,0.012,0.27,TRUE
+laptop vs university cluster,4,"log residual scale, mean",0.0051,2488,2213,0.0291,0.176,TRUE
+laptop vs university cluster,4,correlation 1,0.0086,5655,5632,0.0188,0.455,TRUE
+laptop vs university cluster,4,correlation 2,0.067,791,950,0.0491,1.364,TRUE
+laptop vs university cluster,4,correlation 3,0.0367,3205,3691,0.0241,1.524,TRUE
+laptop vs university cluster,4,SD of level,0.0467,1210,1200,0.041,1.139,TRUE
+laptop vs university cluster,4,SD of second term,0.0055,3821,4057,0.0226,0.243,TRUE
+laptop vs university cluster,4,SD of log scale,0.0038,3045,3544,0.0249,0.154,TRUE
+laptop vs university cluster,5,"level, mean",0.0975,928,1192,0.0433,2.252,FALSE
+laptop vs university cluster,5,"second term, mean",0.0082,5141,5358,0.0196,0.417,TRUE
+laptop vs university cluster,5,rate,0.0004,14764,15862,0.0113,0.037,TRUE
+laptop vs university cluster,5,"log residual scale, mean",0.0104,1608,2403,0.032,0.326,TRUE
+laptop vs university cluster,5,correlation 1,0.0143,4020,4985,0.0212,0.675,TRUE
+laptop vs university cluster,5,correlation 2,0.0099,850,1055,0.0457,0.218,TRUE
+laptop vs university cluster,5,correlation 3,0.0208,2387,3048,0.0272,0.762,TRUE
+laptop vs university cluster,5,SD of level,0.034,1181,1444,0.0386,0.881,TRUE
+laptop vs university cluster,5,SD of second term,0.0088,3648,3448,0.024,0.367,TRUE
+laptop vs university cluster,5,SD of log scale,0.0228,2788,3289,0.0254,0.898,TRUE
+laptop vs university cluster,6,"level, mean",0.0449,1397,1685,0.0366,1.228,TRUE
+laptop vs university cluster,6,"second term, mean",0.0108,4827,4922,0.0201,0.535,TRUE
+laptop vs university cluster,6,rate,0.0012,16368,14683,0.0114,0.106,TRUE
+laptop vs university cluster,6,"log residual scale, mean",0.0527,2841,3205,0.0257,2.047,FALSE
+laptop vs university cluster,6,correlation 1,0.0197,5314,6068,0.0188,1.045,TRUE
+laptop vs university cluster,6,correlation 2,0.0558,1125,1014,0.0447,1.246,TRUE
+laptop vs university cluster,6,correlation 3,0.027,2805,2772,0.0265,1.017,TRUE
+laptop vs university cluster,6,SD of level,0.0462,1436,1595,0.0358,1.291,TRUE
+laptop vs university cluster,6,SD of second term,0.0346,3750,3378,0.0237,1.459,TRUE
+laptop vs university cluster,6,SD of log scale,0.0431,3800,4099,0.0225,1.912,TRUE
+laptop vs university cluster,7,"level, mean",0.0333,1103,1289,0.0402,0.829,TRUE
+laptop vs university cluster,7,"second term, mean",0.0033,4724,5305,0.0199,0.166,TRUE
+laptop vs university cluster,7,rate,0.0088,13257,11438,0.0126,0.701,TRUE
+laptop vs university cluster,7,"log residual scale, mean",0.011,2150,1961,0.0318,0.344,TRUE
+laptop vs university cluster,7,correlation 1,0.0076,4313,4283,0.0216,0.352,TRUE
+laptop vs university cluster,7,correlation 2,0.0151,909,892,0.0471,0.32,TRUE
+laptop vs university cluster,7,correlation 3,0.0222,2801,2867,0.0265,0.838,TRUE
+laptop vs university cluster,7,SD of level,0.0117,1292,1458,0.0377,0.31,TRUE
+laptop vs university cluster,7,SD of second term,0.0437,3534,3395,0.0242,1.805,TRUE
+laptop vs university cluster,7,SD of log scale,0.0026,3209,2943,0.0255,0.102,TRUE
+laptop vs university cluster,8,"level, mean",0.0511,1092,1661,0.0392,1.306,TRUE
+laptop vs university cluster,8,"second term, mean",0.0175,6018,6939,0.0175,0.999,TRUE
+laptop vs university cluster,8,rate,0.002,12044,15148,0.0122,0.161,TRUE
+laptop vs university cluster,8,"log residual scale, mean",0.0481,2604,2789,0.0273,1.764,TRUE
+laptop vs university cluster,8,correlation 1,0.0008,4708,6116,0.0195,0.04,TRUE
+laptop vs university cluster,8,correlation 2,0.0168,1111,1214,0.0411,0.408,TRUE
+laptop vs university cluster,8,correlation 3,0.0064,3142,3252,0.0251,0.256,TRUE
+laptop vs university cluster,8,SD of level,0.0001,1587,1675,0.0346,0.003,TRUE
+laptop vs university cluster,8,SD of second term,0.0071,3687,3597,0.0233,0.304,TRUE
+laptop vs university cluster,8,SD of log scale,0.0037,3409,3656,0.0236,0.157,TRUE
+laptop vs university cluster,9,"level, mean",0.0086,1464,1388,0.0381,0.225,TRUE
+laptop vs university cluster,9,"second term, mean",0.0028,4611,4296,0.0214,0.131,TRUE
+laptop vs university cluster,9,rate,0.0215,13315,13341,0.0123,1.757,TRUE
+laptop vs university cluster,9,"log residual scale, mean",0.0313,1897,1805,0.0331,0.946,TRUE
+laptop vs university cluster,9,correlation 1,0.0181,4206,4503,0.0216,0.841,TRUE
+laptop vs university cluster,9,correlation 2,0.0252,1160,1112,0.0427,0.589,TRUE
+laptop vs university cluster,9,correlation 3,0.0367,2658,2730,0.0271,1.352,TRUE
+laptop vs university cluster,9,SD of level,0.0207,1660,1271,0.0385,0.537,TRUE
+laptop vs university cluster,9,SD of second term,0.0043,3600,3661,0.0235,0.183,TRUE
+laptop vs university cluster,9,SD of log scale,0.0281,2849,2931,0.0264,1.064,TRUE
+"laptop vs university cluster, earlier setup outside the container",1,"level, mean",0.0096,1288,1113,0.0414,0.233,TRUE
+"laptop vs university cluster, earlier setup outside the container",1,"second term, mean",0.0111,4063,3364,0.0235,0.472,TRUE
+"laptop vs university cluster, earlier setup outside the container",1,rate,0.0173,13788,13886,0.0121,1.427,TRUE
+"laptop vs university cluster, earlier setup outside the container",1,"log residual scale, mean",0.0329,1804,1897,0.0331,0.995,TRUE
+"laptop vs university cluster, earlier setup outside the container",1,correlation 1,0.0078,3391,3933,0.0235,0.33,TRUE
+"laptop vs university cluster, earlier setup outside the container",1,correlation 2,0.034,1111,994,0.0441,0.771,TRUE
+"laptop vs university cluster, earlier setup outside the container",1,correlation 3,0.0265,2344,2458,0.0288,0.92,TRUE
+"laptop vs university cluster, earlier setup outside the container",1,SD of level,0.0454,1440,1131,0.0399,1.137,TRUE
+"laptop vs university cluster, earlier setup outside the container",1,SD of second term,0.0719,3530,3137,0.0249,2.893,FALSE
+"laptop vs university cluster, earlier setup outside the container",1,SD of log scale,0.0277,3049,3334,0.0246,1.123,TRUE
+"laptop vs university cluster, earlier setup outside the container",10,"level, mean",0.0584,1279,1325,0.0396,1.474,TRUE
+"laptop vs university cluster, earlier setup outside the container",10,"second term, mean",0.0077,4628,4571,0.0208,0.371,TRUE
+"laptop vs university cluster, earlier setup outside the container",10,rate,0.0127,14145,13505,0.0119,1.072,TRUE
+"laptop vs university cluster, earlier setup outside the container",10,"log residual scale, mean",0.0799,1900,2091,0.0316,2.528,FALSE
+"laptop vs university cluster, earlier setup outside the container",10,correlation 1,0.0013,4378,4824,0.0209,0.062,TRUE
+"laptop vs university cluster, earlier setup outside the container",10,correlation 2,0.014,1189,1158,0.0419,0.335,TRUE
+"laptop vs university cluster, earlier setup outside the container",10,correlation 3,0.0028,2384,3214,0.027,0.103,TRUE
+"laptop vs university cluster, earlier setup outside the container",10,SD of level,0.0352,1248,1385,0.0395,0.891,TRUE
+"laptop vs university cluster, earlier setup outside the container",10,SD of second term,0.0231,3857,4183,0.0222,1.039,TRUE
+"laptop vs university cluster, earlier setup outside the container",10,SD of log scale,0.0032,3418,3368,0.0246,0.13,TRUE
+"laptop vs university cluster, earlier setup outside the container",2,"level, mean",0.0537,1086,901,0.0454,1.183,TRUE
+"laptop vs university cluster, earlier setup outside the container",2,"second term, mean",0.04,4923,4524,0.0203,1.966,TRUE
+"laptop vs university cluster, earlier setup outside the container",2,rate,0.004,16342,14645,0.0113,0.357,TRUE
+"laptop vs university cluster, earlier setup outside the container",2,"log residual scale, mean",0.0127,2208,2220,0.0304,0.419,TRUE
+"laptop vs university cluster, earlier setup outside the container",2,correlation 1,0.008,4650,4825,0.0203,0.392,TRUE
+"laptop vs university cluster, earlier setup outside the container",2,correlation 2,0.0502,734,753,0.0522,0.962,TRUE
+"laptop vs university cluster, earlier setup outside the container",2,correlation 3,0.0336,2779,2777,0.0266,1.264,TRUE
+"laptop vs university cluster, earlier setup outside the container",2,SD of level,0.0237,1367,1271,0.039,0.606,TRUE
+"laptop vs university cluster, earlier setup outside the container",2,SD of second term,0.0292,3514,3417,0.0239,1.221,TRUE
+"laptop vs university cluster, earlier setup outside the container",2,SD of log scale,0.0196,3443,3319,0.0243,0.807,TRUE
+"laptop vs university cluster, earlier setup outside the container",3,"level, mean",0.0778,928,1207,0.0436,1.785,TRUE
+"laptop vs university cluster, earlier setup outside the container",3,"second term, mean",0.0073,4589,5600,0.0198,0.37,TRUE
+"laptop vs university cluster, earlier setup outside the container",3,rate,0.0048,12154,14295,0.0123,0.393,TRUE
+"laptop vs university cluster, earlier setup outside the container",3,"log residual scale, mean",0.0198,1651,2159,0.0329,0.601,TRUE
+"laptop vs university cluster, earlier setup outside the container",3,correlation 1,0.011,4417,5377,0.0203,0.539,TRUE
+"laptop vs university cluster, earlier setup outside the container",3,correlation 2,0.0148,766,1039,0.0478,0.31,TRUE
+"laptop vs university cluster, earlier setup outside the container",3,correlation 3,0.0066,2603,3349,0.0261,0.252,TRUE
+"laptop vs university cluster, earlier setup outside the container",3,SD of level,0.0442,1086,1338,0.0406,1.09,TRUE
+"laptop vs university cluster, earlier setup outside the container",3,SD of second term,0.0069,3499,3742,0.0233,0.297,TRUE
+"laptop vs university cluster, earlier setup outside the container",3,SD of log scale,0.0123,2764,3787,0.0249,0.494,TRUE
+"laptop vs university cluster, earlier setup outside the container",4,"level, mean",0.026,1185,1584,0.0383,0.68,TRUE
+"laptop vs university cluster, earlier setup outside the container",4,"second term, mean",0.0049,5138,5552,0.0194,0.254,TRUE
+"laptop vs university cluster, earlier setup outside the container",4,rate,0.0002,12889,15421,0.0118,0.017,TRUE
+"laptop vs university cluster, earlier setup outside the container",4,"log residual scale, mean",0.0018,2488,2861,0.0275,0.067,TRUE
+"laptop vs university cluster, earlier setup outside the container",4,correlation 1,0.0222,5655,6138,0.0186,1.199,TRUE
+"laptop vs university cluster, earlier setup outside the container",4,correlation 2,0.0029,791,1131,0.0472,0.061,TRUE
+"laptop vs university cluster, earlier setup outside the container",4,correlation 3,0.035,3205,3495,0.0242,1.445,TRUE
+"laptop vs university cluster, earlier setup outside the container",4,SD of level,0.0168,1210,1582,0.0384,0.438,TRUE
+"laptop vs university cluster, earlier setup outside the container",4,SD of second term,0.0352,3821,3564,0.0233,1.508,TRUE
+"laptop vs university cluster, earlier setup outside the container",4,SD of log scale,0.0006,3045,3839,0.0244,0.023,TRUE
+"laptop vs university cluster, earlier setup outside the container",5,"level, mean",0.0025,928,1296,0.0425,0.059,TRUE
+"laptop vs university cluster, earlier setup outside the container",5,"second term, mean",0.0397,5141,5193,0.0199,1.996,TRUE
+"laptop vs university cluster, earlier setup outside the container",5,rate,0.0149,14764,13957,0.0117,1.274,TRUE
+"laptop vs university cluster, earlier setup outside the container",5,"log residual scale, mean",0.0183,1608,2098,0.0331,0.553,TRUE
+"laptop vs university cluster, earlier setup outside the container",5,correlation 1,0.0105,4020,4981,0.0211,0.496,TRUE
+"laptop vs university cluster, earlier setup outside the container",5,correlation 2,0.0315,850,1012,0.0467,0.673,TRUE
+"laptop vs university cluster, earlier setup outside the container",5,correlation 3,0.0054,2387,3163,0.0272,0.199,TRUE
+"laptop vs university cluster, earlier setup outside the container",5,SD of level,0.0037,1181,1275,0.0401,0.093,TRUE
+"laptop vs university cluster, earlier setup outside the container",5,SD of second term,0.0238,3648,3414,0.024,0.989,TRUE
+"laptop vs university cluster, earlier setup outside the container",5,SD of log scale,0.0208,2788,2915,0.0264,0.787,TRUE
+"laptop vs university cluster, earlier setup outside the container",6,"level, mean",0.0092,1397,1840,0.0363,0.253,TRUE
+"laptop vs university cluster, earlier setup outside the container",6,"second term, mean",0.0104,4827,6450,0.0191,0.544,TRUE
+"laptop vs university cluster, earlier setup outside the container",6,rate,0.0087,16368,12752,0.0118,0.734,TRUE
+"laptop vs university cluster, earlier setup outside the container",6,"log residual scale, mean",0.0495,2841,3461,0.0253,1.957,TRUE
+"laptop vs university cluster, earlier setup outside the container",6,correlation 1,0.0328,5314,6529,0.0184,1.781,TRUE
+"laptop vs university cluster, earlier setup outside the container",6,correlation 2,0.0126,1125,1001,0.0444,0.284,TRUE
+"laptop vs university cluster, earlier setup outside the container",6,correlation 3,0.0119,2805,3142,0.0261,0.457,TRUE
+"laptop vs university cluster, earlier setup outside the container",6,SD of level,0.0017,1436,1667,0.0353,0.048,TRUE
+"laptop vs university cluster, earlier setup outside the container",6,SD of second term,0.0264,3750,3811,0.0231,1.143,TRUE
+"laptop vs university cluster, earlier setup outside the container",6,SD of log scale,0.0029,3800,3990,0.0228,0.128,TRUE
+"laptop vs university cluster, earlier setup outside the container",7,"level, mean",0.0487,1103,1407,0.0402,1.212,TRUE
+"laptop vs university cluster, earlier setup outside the container",7,"second term, mean",0.0217,4724,4917,0.0202,1.075,TRUE
+"laptop vs university cluster, earlier setup outside the container",7,rate,0.0048,13257,14605,0.012,0.4,TRUE
+"laptop vs university cluster, earlier setup outside the container",7,"log residual scale, mean",0.0136,2150,2389,0.0301,0.452,TRUE
+"laptop vs university cluster, earlier setup outside the container",7,correlation 1,0.01,4313,5073,0.0208,0.48,TRUE
+"laptop vs university cluster, earlier setup outside the container",7,correlation 2,0.0272,909,1081,0.0448,0.607,TRUE
+"laptop vs university cluster, earlier setup outside the container",7,correlation 3,0.0174,2801,3244,0.0256,0.677,TRUE
+"laptop vs university cluster, earlier setup outside the container",7,SD of level,0.0402,1292,1274,0.0391,1.029,TRUE
+"laptop vs university cluster, earlier setup outside the container",7,SD of second term,0.0107,3534,3744,0.0237,0.451,TRUE
+"laptop vs university cluster, earlier setup outside the container",7,SD of log scale,0.0031,3209,3757,0.024,0.128,TRUE
+"laptop vs university cluster, earlier setup outside the container",8,"level, mean",0.0024,1092,1104,0.0432,0.055,TRUE
+"laptop vs university cluster, earlier setup outside the container",8,"second term, mean",0.0019,6018,4778,0.0194,0.098,TRUE
+"laptop vs university cluster, earlier setup outside the container",8,rate,0.0051,12044,14343,0.0123,0.415,TRUE
+"laptop vs university cluster, earlier setup outside the container",8,"log residual scale, mean",0.0096,2604,2397,0.0287,0.336,TRUE
+"laptop vs university cluster, earlier setup outside the container",8,correlation 1,0.0357,4708,4879,0.0206,1.734,TRUE
+"laptop vs university cluster, earlier setup outside the container",8,correlation 2,0.0187,1111,1077,0.0424,0.442,TRUE
+"laptop vs university cluster, earlier setup outside the container",8,correlation 3,0.0221,3142,3236,0.0251,0.883,TRUE
+"laptop vs university cluster, earlier setup outside the container",8,SD of level,0.0471,1587,1426,0.0359,1.313,TRUE
+"laptop vs university cluster, earlier setup outside the container",8,SD of second term,0.0001,3687,3670,0.0233,0.004,TRUE
+"laptop vs university cluster, earlier setup outside the container",8,SD of log scale,0.0098,3409,3862,0.0232,0.42,TRUE
+"laptop vs university cluster, earlier setup outside the container",9,"level, mean",0.0078,1464,1214,0.0395,0.197,TRUE
+"laptop vs university cluster, earlier setup outside the container",9,"second term, mean",0.0021,4611,4628,0.021,0.098,TRUE
+"laptop vs university cluster, earlier setup outside the container",9,rate,0.0073,13315,14660,0.012,0.613,TRUE
+"laptop vs university cluster, earlier setup outside the container",9,"log residual scale, mean",0.0219,1897,1966,0.0325,0.673,TRUE
+"laptop vs university cluster, earlier setup outside the container",9,correlation 1,0.0035,4206,4777,0.021,0.166,TRUE
+"laptop vs university cluster, earlier setup outside the container",9,correlation 2,0.0004,1160,1049,0.0428,0.009,TRUE
+"laptop vs university cluster, earlier setup outside the container",9,correlation 3,0.0326,2658,2473,0.0277,1.176,TRUE
+"laptop vs university cluster, earlier setup outside the container",9,SD of level,0.0031,1660,1450,0.0363,0.085,TRUE
+"laptop vs university cluster, earlier setup outside the container",9,SD of second term,0.0004,3600,3388,0.0242,0.015,TRUE
+"laptop vs university cluster, earlier setup outside the container",9,SD of log scale,0.0004,2849,3262,0.0259,0.015,TRUE
+laptop vs national supercomputer,1,"level, mean",0.0559,1288,1228,0.0403,1.388,TRUE
+laptop vs national supercomputer,1,"second term, mean",0.0091,4063,4582,0.0216,0.421,TRUE
+laptop vs national supercomputer,1,rate,0.0251,13788,15183,0.0119,2.115,FALSE
+laptop vs national supercomputer,1,"log residual scale, mean",0.0153,1804,2010,0.0325,0.469,TRUE
+laptop vs national supercomputer,1,correlation 1,0.0242,3391,4320,0.0229,1.057,TRUE
+laptop vs national supercomputer,1,correlation 2,0.073,1111,969,0.0447,1.634,TRUE
+laptop vs national supercomputer,1,correlation 3,0.0087,2344,2271,0.0294,0.295,TRUE
+laptop vs national supercomputer,1,SD of level,0.0638,1440,1397,0.0379,1.683,TRUE
+laptop vs national supercomputer,1,SD of second term,0.024,3530,3499,0.0239,1.005,TRUE
+laptop vs national supercomputer,1,SD of log scale,0.0086,3049,2760,0.0262,0.327,TRUE
+laptop vs national supercomputer,10,"level, mean",0.0405,1279,1502,0.0382,1.061,TRUE
+laptop vs national supercomputer,10,"second term, mean",0.0116,4628,5132,0.0202,0.575,TRUE
+laptop vs national supercomputer,10,rate,0.0084,14145,15722,0.0115,0.735,TRUE
+laptop vs national supercomputer,10,"log residual scale, mean",0.0241,1900,2333,0.0309,0.781,TRUE
+laptop vs national supercomputer,10,correlation 1,0.0065,4378,5758,0.0199,0.328,TRUE
+laptop vs national supercomputer,10,correlation 2,0.0211,1189,956,0.0438,0.481,TRUE
+laptop vs national supercomputer,10,correlation 3,0.0254,2384,3418,0.0265,0.961,TRUE
+laptop vs national supercomputer,10,SD of level,0.0328,1248,1375,0.0391,0.841,TRUE
+laptop vs national supercomputer,10,SD of second term,0.0087,3857,3928,0.0226,0.384,TRUE
+laptop vs national supercomputer,10,SD of log scale,0.0252,3418,3318,0.0244,1.032,TRUE
+laptop vs national supercomputer,2,"level, mean",0.0775,1086,1221,0.0417,1.858,TRUE
+laptop vs national supercomputer,2,"second term, mean",0.0134,4923,5418,0.0196,0.683,TRUE
+laptop vs national supercomputer,2,rate,0.0103,16342,14083,0.0114,0.906,TRUE
+laptop vs national supercomputer,2,"log residual scale, mean",0.0268,2208,2760,0.0288,0.932,TRUE
+laptop vs national supercomputer,2,correlation 1,0.0185,4650,5707,0.0196,0.942,TRUE
+laptop vs national supercomputer,2,correlation 2,0.0332,734,814,0.0502,0.662,TRUE
+laptop vs national supercomputer,2,correlation 3,0.0461,2779,3219,0.0257,1.791,TRUE
+laptop vs national supercomputer,2,SD of level,0.0111,1367,1250,0.0393,0.281,TRUE
+laptop vs national supercomputer,2,SD of second term,0.0014,3514,3671,0.0236,0.061,TRUE
+laptop vs national supercomputer,2,SD of log scale,0.0244,3443,3567,0.0238,1.028,TRUE
+laptop vs national supercomputer,3,"level, mean",0.0434,928,1229,0.0431,1.008,TRUE
+laptop vs national supercomputer,3,"second term, mean",0.0079,4589,4491,0.0209,0.378,TRUE
+laptop vs national supercomputer,3,rate,0.005,12154,14060,0.0125,0.402,TRUE
+laptop vs national supercomputer,3,"log residual scale, mean",0.024,1651,1846,0.0333,0.719,TRUE
+laptop vs national supercomputer,3,correlation 1,0.0101,4417,5346,0.0203,0.495,TRUE
+laptop vs national supercomputer,3,correlation 2,0.0405,766,984,0.048,0.843,TRUE
+laptop vs national supercomputer,3,correlation 3,0.0362,2603,2896,0.0268,1.349,TRUE
+laptop vs national supercomputer,3,SD of level,0.0554,1086,1233,0.041,1.352,TRUE
+laptop vs national supercomputer,3,SD of second term,0.0111,3499,3539,0.0235,0.471,TRUE
+laptop vs national supercomputer,3,SD of log scale,0.0013,2764,2731,0.027,0.047,TRUE
+laptop vs national supercomputer,4,"level, mean",0.0541,1185,1261,0.0398,1.357,TRUE
+laptop vs national supercomputer,4,"second term, mean",0.0025,5138,5407,0.0195,0.126,TRUE
+laptop vs national supercomputer,4,rate,0.0032,12889,14401,0.012,0.27,TRUE
+laptop vs national supercomputer,4,"log residual scale, mean",0.0051,2488,2213,0.0291,0.176,TRUE
+laptop vs national supercomputer,4,correlation 1,0.0086,5655,5632,0.0188,0.455,TRUE
+laptop vs national supercomputer,4,correlation 2,0.067,791,950,0.0491,1.364,TRUE
+laptop vs national supercomputer,4,correlation 3,0.0367,3205,3691,0.0241,1.524,TRUE
+laptop vs national supercomputer,4,SD of level,0.0467,1210,1200,0.041,1.139,TRUE
+laptop vs national supercomputer,4,SD of second term,0.0055,3821,4057,0.0226,0.243,TRUE
+laptop vs national supercomputer,4,SD of log scale,0.0038,3045,3544,0.0249,0.154,TRUE
+laptop vs national supercomputer,5,"level, mean",0.0975,928,1192,0.0433,2.252,FALSE
+laptop vs national supercomputer,5,"second term, mean",0.0082,5141,5358,0.0196,0.417,TRUE
+laptop vs national supercomputer,5,rate,0.0004,14764,15862,0.0113,0.037,TRUE
+laptop vs national supercomputer,5,"log residual scale, mean",0.0104,1608,2403,0.032,0.326,TRUE
+laptop vs national supercomputer,5,correlation 1,0.0143,4020,4985,0.0212,0.675,TRUE
+laptop vs national supercomputer,5,correlation 2,0.0099,850,1055,0.0457,0.218,TRUE
+laptop vs national supercomputer,5,correlation 3,0.0208,2387,3048,0.0272,0.762,TRUE
+laptop vs national supercomputer,5,SD of level,0.034,1181,1444,0.0386,0.881,TRUE
+laptop vs national supercomputer,5,SD of second term,0.0088,3648,3448,0.024,0.367,TRUE
+laptop vs national supercomputer,5,SD of log scale,0.0228,2788,3289,0.0254,0.898,TRUE
+laptop vs national supercomputer,6,"level, mean",0.0449,1397,1685,0.0366,1.228,TRUE
+laptop vs national supercomputer,6,"second term, mean",0.0108,4827,4922,0.0201,0.535,TRUE
+laptop vs national supercomputer,6,rate,0.0012,16368,14683,0.0114,0.106,TRUE
+laptop vs national supercomputer,6,"log residual scale, mean",0.0527,2841,3205,0.0257,2.047,FALSE
+laptop vs national supercomputer,6,correlation 1,0.0197,5314,6068,0.0188,1.045,TRUE
+laptop vs national supercomputer,6,correlation 2,0.0558,1125,1014,0.0447,1.246,TRUE
+laptop vs national supercomputer,6,correlation 3,0.027,2805,2772,0.0265,1.017,TRUE
+laptop vs national supercomputer,6,SD of level,0.0462,1436,1595,0.0358,1.291,TRUE
+laptop vs national supercomputer,6,SD of second term,0.0346,3750,3378,0.0237,1.459,TRUE
+laptop vs national supercomputer,6,SD of log scale,0.0431,3800,4099,0.0225,1.912,TRUE
+laptop vs national supercomputer,7,"level, mean",0.0333,1103,1289,0.0402,0.829,TRUE
+laptop vs national supercomputer,7,"second term, mean",0.0033,4724,5305,0.0199,0.166,TRUE
+laptop vs national supercomputer,7,rate,0.0088,13257,11438,0.0126,0.701,TRUE
+laptop vs national supercomputer,7,"log residual scale, mean",0.011,2150,1961,0.0318,0.344,TRUE
+laptop vs national supercomputer,7,correlation 1,0.0076,4313,4283,0.0216,0.352,TRUE
+laptop vs national supercomputer,7,correlation 2,0.0151,909,892,0.0471,0.32,TRUE
+laptop vs national supercomputer,7,correlation 3,0.0222,2801,2867,0.0265,0.838,TRUE
+laptop vs national supercomputer,7,SD of level,0.0117,1292,1458,0.0377,0.31,TRUE
+laptop vs national supercomputer,7,SD of second term,0.0437,3534,3395,0.0242,1.805,TRUE
+laptop vs national supercomputer,7,SD of log scale,0.0026,3209,2943,0.0255,0.102,TRUE
+laptop vs national supercomputer,8,"level, mean",0.0511,1092,1661,0.0392,1.306,TRUE
+laptop vs national supercomputer,8,"second term, mean",0.0175,6018,6939,0.0175,0.999,TRUE
+laptop vs national supercomputer,8,rate,0.002,12044,15148,0.0122,0.161,TRUE
+laptop vs national supercomputer,8,"log residual scale, mean",0.0481,2604,2789,0.0273,1.764,TRUE
+laptop vs national supercomputer,8,correlation 1,0.0008,4708,6116,0.0195,0.04,TRUE
+laptop vs national supercomputer,8,correlation 2,0.0168,1111,1214,0.0411,0.408,TRUE
+laptop vs national supercomputer,8,correlation 3,0.0064,3142,3252,0.0251,0.256,TRUE
+laptop vs national supercomputer,8,SD of level,0.0001,1587,1675,0.0346,0.003,TRUE
+laptop vs national supercomputer,8,SD of second term,0.0071,3687,3597,0.0233,0.304,TRUE
+laptop vs national supercomputer,8,SD of log scale,0.0037,3409,3656,0.0236,0.157,TRUE
+laptop vs national supercomputer,9,"level, mean",0.0086,1464,1388,0.0381,0.225,TRUE
+laptop vs national supercomputer,9,"second term, mean",0.0028,4611,4296,0.0214,0.131,TRUE
+laptop vs national supercomputer,9,rate,0.0215,13315,13341,0.0123,1.757,TRUE
+laptop vs national supercomputer,9,"log residual scale, mean",0.0313,1897,1805,0.0331,0.946,TRUE
+laptop vs national supercomputer,9,correlation 1,0.0181,4206,4503,0.0216,0.841,TRUE
+laptop vs national supercomputer,9,correlation 2,0.0252,1160,1112,0.0427,0.589,TRUE
+laptop vs national supercomputer,9,correlation 3,0.0367,2658,2730,0.0271,1.352,TRUE
+laptop vs national supercomputer,9,SD of level,0.0207,1660,1271,0.0385,0.537,TRUE
+laptop vs national supercomputer,9,SD of second term,0.0043,3600,3661,0.0235,0.183,TRUE
+laptop vs national supercomputer,9,SD of log scale,0.0281,2849,2931,0.0264,1.064,TRUE
+national supercomputer vs university cluster,1,"level, mean",0.0,1228,1228,0.0404,0.0,TRUE
+national supercomputer vs university cluster,1,"second term, mean",0.0,4582,4582,0.0209,0.0,TRUE
+national supercomputer vs university cluster,1,rate,0.0,15183,15183,0.0115,0.0,TRUE
+national supercomputer vs university cluster,1,"log residual scale, mean",0.0,2010,2010,0.0315,0.0,TRUE
+national supercomputer vs university cluster,1,correlation 1,0.0,4320,4320,0.0215,0.0,TRUE
+national supercomputer vs university cluster,1,correlation 2,0.0,969,969,0.0454,0.0,TRUE
+national supercomputer vs university cluster,1,correlation 3,0.0,2271,2271,0.0297,0.0,TRUE
+national supercomputer vs university cluster,1,SD of level,0.0,1397,1397,0.0378,0.0,TRUE
+national supercomputer vs university cluster,1,SD of second term,0.0,3499,3499,0.0239,0.0,TRUE
+national supercomputer vs university cluster,1,SD of log scale,0.0,2760,2760,0.0269,0.0,TRUE
+national supercomputer vs university cluster,10,"level, mean",0.0,1502,1502,0.0365,0.0,TRUE
+national supercomputer vs university cluster,10,"second term, mean",0.0,5132,5132,0.0197,0.0,TRUE
+national supercomputer vs university cluster,10,rate,0.0,15722,15722,0.0113,0.0,TRUE
+national supercomputer vs university cluster,10,"log residual scale, mean",0.0,2333,2333,0.0293,0.0,TRUE
+national supercomputer vs university cluster,10,correlation 1,0.0,5758,5758,0.0186,0.0,TRUE
+national supercomputer vs university cluster,10,correlation 2,0.0,956,956,0.0457,0.0,TRUE
+national supercomputer vs university cluster,10,correlation 3,0.0,3418,3418,0.0242,0.0,TRUE
+national supercomputer vs university cluster,10,SD of level,0.0,1375,1375,0.0381,0.0,TRUE
+national supercomputer vs university cluster,10,SD of second term,0.0,3928,3928,0.0226,0.0,TRUE
+national supercomputer vs university cluster,10,SD of log scale,0.0,3318,3318,0.0246,0.0,TRUE
+national supercomputer vs university cluster,2,"level, mean",0.0,1221,1221,0.0405,0.0,TRUE
+national supercomputer vs university cluster,2,"second term, mean",0.0,5418,5418,0.0192,0.0,TRUE
+national supercomputer vs university cluster,2,rate,0.0,14083,14083,0.0119,0.0,TRUE
+national supercomputer vs university cluster,2,"log residual scale, mean",0.0,2760,2760,0.0269,0.0,TRUE
+national supercomputer vs university cluster,2,correlation 1,0.0,5707,5707,0.0187,0.0,TRUE
+national supercomputer vs university cluster,2,correlation 2,0.0,814,814,0.0496,0.0,TRUE
+national supercomputer vs university cluster,2,correlation 3,0.0,3219,3219,0.0249,0.0,TRUE
+national supercomputer vs university cluster,2,SD of level,0.0,1250,1250,0.04,0.0,TRUE
+national supercomputer vs university cluster,2,SD of second term,0.0,3671,3671,0.0233,0.0,TRUE
+national supercomputer vs university cluster,2,SD of log scale,0.0,3567,3567,0.0237,0.0,TRUE
+national supercomputer vs university cluster,3,"level, mean",0.0,1229,1229,0.0403,0.0,TRUE
+national supercomputer vs university cluster,3,"second term, mean",0.0,4491,4491,0.0211,0.0,TRUE
+national supercomputer vs university cluster,3,rate,0.0,14060,14060,0.0119,0.0,TRUE
+national supercomputer vs university cluster,3,"log residual scale, mean",0.0,1846,1846,0.0329,0.0,TRUE
+national supercomputer vs university cluster,3,correlation 1,0.0,5346,5346,0.0193,0.0,TRUE
+national supercomputer vs university cluster,3,correlation 2,0.0,984,984,0.0451,0.0,TRUE
+national supercomputer vs university cluster,3,correlation 3,0.0,2896,2896,0.0263,0.0,TRUE
+national supercomputer vs university cluster,3,SD of level,0.0,1233,1233,0.0403,0.0,TRUE
+national supercomputer vs university cluster,3,SD of second term,0.0,3539,3539,0.0238,0.0,TRUE
+national supercomputer vs university cluster,3,SD of log scale,0.0,2731,2731,0.0271,0.0,TRUE
+national supercomputer vs university cluster,4,"level, mean",0.0,1261,1261,0.0398,0.0,TRUE
+national supercomputer vs university cluster,4,"second term, mean",0.0,5407,5407,0.0192,0.0,TRUE
+national supercomputer vs university cluster,4,rate,0.0,14401,14401,0.0118,0.0,TRUE
+national supercomputer vs university cluster,4,"log residual scale, mean",0.0,2213,2213,0.0301,0.0,TRUE
+national supercomputer vs university cluster,4,correlation 1,0.0,5632,5632,0.0188,0.0,TRUE
+national supercomputer vs university cluster,4,correlation 2,0.0,950,950,0.0459,0.0,TRUE
+national supercomputer vs university cluster,4,correlation 3,0.0,3691,3691,0.0233,0.0,TRUE
+national supercomputer vs university cluster,4,SD of level,0.0,1200,1200,0.0408,0.0,TRUE
+national supercomputer vs university cluster,4,SD of second term,0.0,4057,4057,0.0222,0.0,TRUE
+national supercomputer vs university cluster,4,SD of log scale,0.0,3544,3544,0.0238,0.0,TRUE
+national supercomputer vs university cluster,5,"level, mean",0.0,1192,1192,0.041,0.0,TRUE
+national supercomputer vs university cluster,5,"second term, mean",0.0,5358,5358,0.0193,0.0,TRUE
+national supercomputer vs university cluster,5,rate,0.0,15862,15862,0.0112,0.0,TRUE
+national supercomputer vs university cluster,5,"log residual scale, mean",0.0,2403,2403,0.0289,0.0,TRUE
+national supercomputer vs university cluster,5,correlation 1,0.0,4985,4985,0.02,0.0,TRUE
+national supercomputer vs university cluster,5,correlation 2,0.0,1055,1055,0.0435,0.0,TRUE
+national supercomputer vs university cluster,5,correlation 3,0.0,3048,3048,0.0256,0.0,TRUE
+national supercomputer vs university cluster,5,SD of level,0.0,1444,1444,0.0372,0.0,TRUE
+national supercomputer vs university cluster,5,SD of second term,0.0,3448,3448,0.0241,0.0,TRUE
+national supercomputer vs university cluster,5,SD of log scale,0.0,3289,3289,0.0247,0.0,TRUE
+national supercomputer vs university cluster,6,"level, mean",0.0,1685,1685,0.0345,0.0,TRUE
+national supercomputer vs university cluster,6,"second term, mean",0.0,4922,4922,0.0202,0.0,TRUE
+national supercomputer vs university cluster,6,rate,0.0,14683,14683,0.0117,0.0,TRUE
+national supercomputer vs university cluster,6,"log residual scale, mean",0.0,3205,3205,0.025,0.0,TRUE
+national supercomputer vs university cluster,6,correlation 1,0.0,6068,6068,0.0182,0.0,TRUE
+national supercomputer vs university cluster,6,correlation 2,0.0,1014,1014,0.0444,0.0,TRUE
+national supercomputer vs university cluster,6,correlation 3,0.0,2772,2772,0.0269,0.0,TRUE
+national supercomputer vs university cluster,6,SD of level,0.0,1595,1595,0.0354,0.0,TRUE
+national supercomputer vs university cluster,6,SD of second term,0.0,3378,3378,0.0243,0.0,TRUE
+national supercomputer vs university cluster,6,SD of log scale,0.0,4099,4099,0.0221,0.0,TRUE
+national supercomputer vs university cluster,7,"level, mean",0.0,1289,1289,0.0394,0.0,TRUE
+national supercomputer vs university cluster,7,"second term, mean",0.0,5305,5305,0.0194,0.0,TRUE
+national supercomputer vs university cluster,7,rate,0.0,11438,11438,0.0132,0.0,TRUE
+national supercomputer vs university cluster,7,"log residual scale, mean",0.0,1961,1961,0.0319,0.0,TRUE
+national supercomputer vs university cluster,7,correlation 1,0.0,4283,4283,0.0216,0.0,TRUE
+national supercomputer vs university cluster,7,correlation 2,0.0,892,892,0.0474,0.0,TRUE
+national supercomputer vs university cluster,7,correlation 3,0.0,2867,2867,0.0264,0.0,TRUE
+national supercomputer vs university cluster,7,SD of level,0.0,1458,1458,0.037,0.0,TRUE
+national supercomputer vs university cluster,7,SD of second term,0.0,3395,3395,0.0243,0.0,TRUE
+national supercomputer vs university cluster,7,SD of log scale,0.0,2943,2943,0.0261,0.0,TRUE
+national supercomputer vs university cluster,8,"level, mean",0.0,1661,1661,0.0347,0.0,TRUE
+national supercomputer vs university cluster,8,"second term, mean",0.0,6939,6939,0.017,0.0,TRUE
+national supercomputer vs university cluster,8,rate,0.0,15148,15148,0.0115,0.0,TRUE
+national supercomputer vs university cluster,8,"log residual scale, mean",0.0,2789,2789,0.0268,0.0,TRUE
+national supercomputer vs university cluster,8,correlation 1,0.0,6116,6116,0.0181,0.0,TRUE
+national supercomputer vs university cluster,8,correlation 2,0.0,1214,1214,0.0406,0.0,TRUE
+national supercomputer vs university cluster,8,correlation 3,0.0,3252,3252,0.0248,0.0,TRUE
+national supercomputer vs university cluster,8,SD of level,0.0,1675,1675,0.0346,0.0,TRUE
+national supercomputer vs university cluster,8,SD of second term,0.0,3597,3597,0.0236,0.0,TRUE
+national supercomputer vs university cluster,8,SD of log scale,0.0,3656,3656,0.0234,0.0,TRUE
+national supercomputer vs university cluster,9,"level, mean",0.0,1388,1388,0.038,0.0,TRUE
+national supercomputer vs university cluster,9,"second term, mean",0.0,4296,4296,0.0216,0.0,TRUE
+national supercomputer vs university cluster,9,rate,0.0,13341,13341,0.0122,0.0,TRUE
+national supercomputer vs university cluster,9,"log residual scale, mean",0.0,1805,1805,0.0333,0.0,TRUE
+national supercomputer vs university cluster,9,correlation 1,0.0,4503,4503,0.0211,0.0,TRUE
+national supercomputer vs university cluster,9,correlation 2,0.0,1112,1112,0.0424,0.0,TRUE
+national supercomputer vs university cluster,9,correlation 3,0.0,2730,2730,0.0271,0.0,TRUE
+national supercomputer vs university cluster,9,SD of level,0.0,1271,1271,0.0397,0.0,TRUE
+national supercomputer vs university cluster,9,SD of second term,0.0,3661,3661,0.0234,0.0,TRUE
+national supercomputer vs university cluster,9,SD of log scale,0.0,2931,2931,0.0261,0.0,TRUE

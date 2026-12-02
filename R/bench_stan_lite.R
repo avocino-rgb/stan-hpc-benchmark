@@ -176,7 +176,7 @@ writeLines(stan_lmm, f_lmm)
 
 # ---- Simulated data (identical on every machine) ---------------------------------
 
-sim_decay <- function(n_people, n_days, seed) {
+sim_nonlinear <- function(n_people, n_days, seed) {
   set.seed(seed)
   id   <- rep(seq_len(n_people), each = n_days)
   time <- rep(0:(n_days - 1), times = n_people)
@@ -197,7 +197,7 @@ sim_lmm <- function(n_people, n_days, seed) {
   list(N = length(y), J = n_people, id = id, time = time, y = y)
 }
 
-d_nl  <- sim_decay(300, 10, seed = 2026)
+d_nl  <- sim_nonlinear(300, 10, seed = 2026)
 d_lmm <- sim_lmm(500, 20, seed = 2027)
 
 fit_timed <- function(mod, dat, chains, seed, adapt_delta = 0.95) {
