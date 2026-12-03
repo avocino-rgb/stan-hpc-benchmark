@@ -24,6 +24,7 @@ Every machine used brms 2.23.0, cmdstanr 0.9.0 and CmdStan 2.36.0. Each fit runs
 - Filling a node slows every fit. On one Gadi node the same fit took 24 minutes with 1 or 4 fits running and 58 minutes with 12. Output rose only 21%, from 10.1 to 12.2 fits per node-hour.
 - The clusters win on volume. A Gadi node ran 332 small-model fits an hour against 245 on the laptop.
 - A Slurm "CPU" may be a hyperthread. With `--hint=nomultithread` each Deakin HPC fit got 4 physical cores and ran about 23% faster (median 3,431 s against 4,428 s on the same three fits), but used twice the physical cores. For throughput the default is better; for turnaround on a few fits, ask for physical cores.
+- How busy the node is matters more than the machine. With a whole idle node to itself (`--exclusive`), the same Deakin HPC fit took 1,220 s, against 4,428 s on shared nodes, 1,439 s alone on a Gadi node and 753 s on the laptop. On an idle node the fit's 4 chains can each run on its own physical core, so this is the best case for that hardware. Further fits of this test will be added as they finish.
 - The same container gave identical posterior means on both HPC systems. The laptop agreed with them within 0.1 posterior SDs.
 
 ## A full study in practice
@@ -60,7 +61,7 @@ The files are in `results/full_study/` and `results/research_model/agreement_pai
 | `jobs/slurm/` | Slurm jobs for a university cluster. Setup, standard suite, and an array job for many independent fits. |
 | `results/standard_suite/` | Standard suite results for the three machines. |
 | `results/full_study/` | Run time of the full simulation study by machine, and by model variant on the Deakin HPC. |
-| `results/research_model/` | Seconds per fit for 10 matched fits of the research model on each machine, the packing test, and the hyperthreading test. |
+| `results/research_model/` | Seconds per fit for 10 matched fits of the research model on each machine, the packing test, the hyperthreading test, and the idle-node test. |
 | `analysis/` | Script that summarises the results. |
 
 The research model itself (data generation and model code) belongs to a simulation study in progress and will be added when that study is published. The job scripts take any one-fit R script through `FIT_SCRIPT`.
