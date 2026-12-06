@@ -24,7 +24,7 @@ Every machine used brms 2.23.0, cmdstanr 0.9.0 and CmdStan 2.36.0. Each fit runs
 - Filling a node slows every fit. On one Gadi node the same fit took 24 minutes with 1 or 4 fits running and 58 minutes with 12. Output rose only 21%, from 10.1 to 12.2 fits per node-hour.
 - The clusters win on volume. A Gadi node ran 332 small-model fits an hour against 245 on the laptop.
 - A Slurm "CPU" may be a hyperthread. With `--hint=nomultithread` each Deakin HPC fit got 4 physical cores and ran about 23% faster (median 3,431 s against 4,428 s on the same three fits), but used twice the physical cores. For throughput the default is better; for turnaround on a few fits, ask for physical cores.
-- How busy the node is matters more than the machine. With a whole idle node to itself (`--exclusive`), the same Deakin HPC fit took 1,220 s, against 4,428 s on shared nodes, 1,439 s alone on a Gadi node and 753 s on the laptop. On an idle node the fit's 4 chains can each run on its own physical core, so this is the best case for that hardware. Further fits of this test will be added as they finish.
+- How busy the node is can matter as much as the machine. With a whole idle node to itself (`--exclusive`), the same three Deakin HPC fits (reps 8 to 10) took 1,191 to 1,369 s, median 1,220 s. On shared nodes they had taken 2,165 to 4,563 s (median 4,428 s), so sharing made them 1.8 to 3.6 times slower. With 1 to 4 fits per Gadi node they took 1,403 to 1,567 s, and on the laptop 565 to 753 s. On an idle node each chain can run on its own physical core, so this is the best case for that hardware.
 - The same container gave identical posterior means on both HPC systems. The laptop agreed with them within 0.1 posterior SDs.
 
 ## A full study in practice
