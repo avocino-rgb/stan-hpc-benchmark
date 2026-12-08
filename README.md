@@ -22,10 +22,10 @@ Every machine used brms 2.23.0, cmdstanr 0.9.0 and CmdStan 2.36.0. Each fit runs
 
 - Per fit, the laptop was fastest. On a nonlinear location-scale model with 300 people over 30 days, the median fit took 9.9 minutes on the laptop, about 24 minutes on a Gadi node with room, and 44 to 58 minutes on cluster nodes running many fits at once.
 - Filling a node slows every fit. On one Gadi node the same fit took 24 minutes with 1 or 4 fits running and 58 minutes with 12. Output rose only 21%, from 10.1 to 12.2 fits per node-hour.
-- The clusters win on volume. A Gadi node ran 332 small-model fits an hour against 245 on the laptop.
+- At the same load of 3 fits at once, the laptop ran 245 small-model fits an hour, Gadi 163 and the Deakin HPC 128. The clusters win on volume: a whole Gadi node ran 339 an hour with 12 fits at once. Per physical core, logged inside each job, the laptop and the Deakin HPC were close (20.4 against 17.6 fits per hour) and Gadi at 12 fits per node gave 7.1.
 - A Slurm "CPU" may be a hyperthread. With `--hint=nomultithread` each Deakin HPC fit got 4 physical cores and ran about 23% faster (median 3,431 s against 4,428 s on the same three fits), but used twice the physical cores. For throughput the default is better; for turnaround on a few fits, ask for physical cores.
-- How busy the node is can matter as much as the machine. With a whole idle node to itself (`--exclusive`), the same three Deakin HPC fits (reps 8 to 10) took 1,191 to 1,369 s, median 1,220 s. On shared nodes they had taken 2,165 to 4,563 s (median 4,428 s), so sharing made them 1.8 to 3.6 times slower. With 1 to 4 fits per Gadi node they took 1,403 to 1,567 s, and on the laptop 565 to 753 s. On an idle node each chain can run on its own physical core, so this is the best case for that hardware.
-- The same container gave identical posterior means on both HPC systems. The laptop agreed with them within 0.1 posterior SDs.
+- How busy the node is can matter as much as the machine. With a whole idle node to itself (`--exclusive`), the same three Deakin HPC fits (reps 8 to 10) took 1,191 to 1,369 s, median 1,220 s. On shared nodes they had taken 2,165 to 4,563 s (median 4,428 s), so in these observed shared-node runs they took 1.8 to 3.6 times as long. With 1 to 4 fits per Gadi node they took 1,403 to 1,567 s, and on the laptop 565 to 753 s. On an idle node each chain can run on its own physical core, so this is the best case for that hardware.
+- The same container gave the same stored posterior means and effective sample sizes on both HPC systems. For the laptop, 97 of 100 posterior-mean comparisons with the university cluster were within two combined Monte Carlo standard errors. These are descriptive checks of ten matched fits per machine.
 
 ## A full study in practice
 
@@ -43,9 +43,9 @@ The research model was then used for a full simulation study of 4,400 fits plus 
 - 7 fits stopped at a 6-hour time limit and 387 needed a refit. Budget for both. A refit at twice the iterations took 1.5 to 3 times as long as a typical first fit, since the fits that fail are the hard ones.
 - Gadi's billing matched the measured fit time closely (1,476 CPU-hours of fitting against 1,524 core-hours charged), so packed nodes wasted little.
 
-- **Forecasting the workload.** Using 5 replications per condition (44 conditions, 220 fits) as a pilot, a simple forecast (mean fit time plus expected refits, divided by fits at once) predicted the remaining 3,520 fits within 1%, 4,452 against 4,407 fit-hours. Over 500 random pilots the ratio of forecast to observed had a median of 1.00, with 90% between 0.92 and 1.09. Single conditions were much less reliable (ratios 0.56 to 2.15), because 5 fits rarely catch convergence failures. Forecast the whole study, not single conditions.
-- **Where the calendar time went.** The Deakin share took 11.2 days and the 20 slots were busy 88% of the time. Other users barely delayed it, since jobs started within seconds. The idle 12% came from splitting the study into four arrays with separate limits, and from one 15-hour pause between batches. One array with one limit, and chained follow-up jobs, would have kept the slots full.
-- **Do the machines agree?** On 10 matched fits per machine (100 parameter comparisons per pair), each difference in posterior means was compared with the pair's combined Monte Carlo error. The two clusters, same container and seeds, gave identical results. The laptop agreed with them within Monte Carlo error, with 97 of 100 comparisons inside twice the combined error, against about 95 expected by chance.
+- **Forecasting the workload.** Using 5 replications per condition (44 conditions, 220 fits) as a pilot, a simple forecast (mean fit time plus expected refits, divided by fits at once) predicted the remaining university-cluster work (3,520 first fits and their refits) within 1%, 4,452 against 4,407 fit-hours. Over 500 random pilots drawn within this study the ratio of forecast to observed had a median of 1.00, with 90% between 0.92 and 1.09. Single conditions were much less reliable (ratios 0.56 to 2.15), because 5 fits rarely catch convergence failures. Forecast the whole study, not single conditions.
+- **Where the calendar time went.** The Deakin main run (4,075 jobs) took 11.2 days and the 20 slots were busy 88% of the time. Other users barely delayed it, since jobs started within seconds. The idle 12% came from splitting the study into four arrays with separate limits, and from one 15-hour pause between batches. One array with one limit, and chained follow-up jobs, would have kept the slots full.
+- **Do the machines agree?** On 10 matched fits per machine (100 parameter comparisons per pair), each difference in posterior means was compared with the pair's combined Monte Carlo error. The two clusters, same container and seeds, gave the same stored summaries. For the laptop, 97 of 100 comparisons were inside twice the combined error. This is a descriptive check, not a formal test.
 
 The files are in `results/full_study/` and `results/research_model/agreement_pair_tests.csv`.
 
@@ -66,11 +66,12 @@ source("analysis/agreement_check.R")  # Step 5, uses results/research_model/agre
 |---|---|
 | `R/` | `bench_stan_lite.R`, the standard suite. Two Stan models written directly in Stan (a nonlinear location-scale model and a linear mixed model), timed on compile, one fit, one chain and several fits at once. Needs only cmdstanr. |
 | `container/` | How to build the software environment, and `setup_packages.R`, which installs the pinned versions. |
-| `jobs/gadi/` | PBS jobs for NCI Gadi. Setup, standard suite, and the 1, 4 and 12 fits per node packing test. |
-| `jobs/slurm/` | Slurm jobs for a university cluster. Setup, standard suite, and an array job for many independent fits. |
-| `results/standard_suite/` | Standard suite results for the three machines, plus a rerun of the laptop on 8 December 2026 that confirmed its figures (linear mixed model 211.5 s against 209.8 s). |
+| `jobs/gadi/` | PBS jobs for NCI Gadi. Setup, standard suite (also a version that logs CPU placement), and the 1, 4 and 12 fits per node packing test. |
+| `jobs/slurm/` | Slurm jobs for a university cluster. Setup, standard suite (also a version that logs CPU placement), and an array job for many independent fits. |
+| `results/standard_suite/` | Standard suite results. The figures reported in the tutorial are the laptop (November 2026, confirmed by a rerun on 8 December) and the two `_placement_logged` files for the clusters (8 and 9 December 2026, R 4.6.1 container, CPU placement logged). The earlier November cluster files are kept for reference. |
 | `results/full_study/` | Run time of the full simulation study by machine, and by model variant on the Deakin HPC. |
 | `results/research_model/` | Seconds per fit for 10 matched fits of the research model on each machine, the packing test, the hyperthreading test, and the idle-node test. |
+| `examples/first_fit/` | The first cluster fit from Box 1 of the tutorial. An R script, a Slurm job, a script that simulates the example data, and a README listing what to install first. |
 | `analysis/` | `summarise_results.R` summarises the benchmark results. `forecast_check.R` and `agreement_check.R` rerun the forecast and agreement checks from the files in `results/`. |
 
 The code for the research model and for the six models in the full study is not included. The job scripts take any one-fit R script through `FIT_SCRIPT`.

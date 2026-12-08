@@ -1,0 +1,32 @@
+#!/bin/bash
+#PBS -P jd82
+#PBS -q normal
+#PBS -l ncpus=48
+#PBS -l mem=190GB
+#PBS -l jobfs=10GB
+#PBS -l walltime=01:00:00
+#PBS -l storage=scratch/jd82
+#PBS -l wd
+#PBS -N stan_bench_lite
+#PBS -j oe
+
+# Standard suite on NCI Gadi, rerun for the BRM tutorial (Dec 2026), logging
+# which CPUs the job got and how many physical cores they are.
+# Same request as the November run, one whole 48-core node.
+# Submit from ~/stan_bench_lite with   qsub bench_lite_placement_gadi.pbs
+# Took 23 minutes and 36 SU in November. Results go to ~/stan_bench_lite/results.
+source ~/IE_Simulation/03_code/nci/gadi_env.sh
+export SLURM_CPUS_PER_TASK=$PBS_NCPUS   # the script reads its core count from here
+
+placement () {
+  CPUS=$(grep Cpus_allowed_list /proc/self/status | cut -f2)
+  PHYS=$(lscpu -p=CPU,CORE,SOCKET | grep -v '^#' | awk -F, -v a="$CPUS" '
+    BEGIN{n=split(a,p,",");for(i=1;i<=n;i++){m=split(p[i],r,"-");
+      if(m==2){for(j=r[1];j<=r[2];j++)ok[j]=1}else ok[r[1]]=1}}
+    ok[$1]{c[$3"-"$2]=1} END{k=0;for(x in c)k++;print k}')
+  echo "PLACEMENT $1  node $(hostname)  CPUs $CPUS  physical cores $PHYS"
+}
+
+placement start
+$RSCRIPT ~/stan_bench_lite/bench_stan_lite.R
+placement end
