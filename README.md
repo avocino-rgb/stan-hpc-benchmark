@@ -36,14 +36,16 @@ The research model was then used for a full simulation study of 4,400 fits plus 
 | NCI Gadi, first fits | 660 | 369 | 1,476 |
 | Deakin Central HPC, first fits | 3,733 | 3,987 | 15,948 |
 | Deakin Central HPC, refits | 386 | 734 | 2,936 |
-| All | 4,779 | 5,090 | 20,360 |
+| All timed fits | 4,779 | 5,090 | 20,360 |
+| 7 timeouts at the 6-hour limit | 7 | 42 | 168 |
+| Known total (one refit untimed) | | 5,132 | 20,528 |
 
 - On the Deakin HPC the work took about 11 days of elapsed time at 20 fits at a time. Gadi took 31.8 node-hours (3,047 service units) for its share.
 - The six model variants ranged from a median of 14 minutes per fit for the linear model to 81 minutes for the largest nonlinear model, and up to about 2.5 hours in the hardest design.
 - 7 fits stopped at a 6-hour time limit and 387 needed a refit. Budget for both. A refit at twice the iterations took 1.5 to 3 times as long as a typical first fit, since the fits that fail are the hard ones.
 - Gadi's billing matched the measured fit time closely (1,476 CPU-hours of fitting against 1,524 core-hours charged), so packed nodes wasted little.
 
-- **Forecasting the workload.** Using 5 replications per condition (44 conditions, 220 fits) as a pilot, a simple forecast (mean fit time plus expected refits, divided by fits at once) predicted the remaining university-cluster work (3,520 first fits and their refits) within 1%, 4,452 against 4,407 fit-hours. Over 500 random pilots drawn within this study the ratio of forecast to observed had a median of 1.00, with 90% between 0.92 and 1.09. Single conditions were much less reliable (ratios 0.56 to 2.15), because 5 fits rarely catch convergence failures. Forecast the whole study, not single conditions.
+- **Forecasting the workload.** Using 5 replications per condition (44 conditions, 220 fits) as a pilot, a simple forecast (mean fit time plus expected refits, divided by fits at once) predicted the remaining university-cluster work (3,520 first fits and their refits) within 1%, 4,452 against 4,407 fit-hours. Over 500 random pilots drawn within this study the ratio of forecast to observed had a median of 1.00, with 90% between 0.92 and 1.09. Single conditions were much less reliable (ratios 0.56 to 2.15), because 5 fits rarely catch convergence failures. Forecast across all conditions together, not condition by condition.
 - **Where the calendar time went.** The Deakin main run (4,075 jobs) took 11.2 days and the 20 slots were busy 88% of the time. Other users barely delayed it, since jobs started within seconds. The idle 12% came from splitting the study into four arrays with separate limits, and from one 15-hour pause between batches. One array with one limit, and chained follow-up jobs, would have kept the slots full.
 - **Do the machines agree?** On 10 matched fits per machine (100 parameter comparisons per pair), each difference in posterior means was compared with the pair's combined Monte Carlo error. The two clusters, same container and seeds, gave the same stored summaries. For the laptop, 97 of 100 comparisons were inside twice the combined error. This is a descriptive check, not a formal test.
 
