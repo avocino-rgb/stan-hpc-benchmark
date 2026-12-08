@@ -47,7 +47,16 @@ The research model was then used for a full simulation study of 4,400 fits plus 
 - **Where the calendar time went.** The Deakin share took 11.2 days and the 20 slots were busy 88% of the time. Other users barely delayed it, since jobs started within seconds. The idle 12% came from splitting the study into four arrays with separate limits, and from one 15-hour pause between batches. One array with one limit, and chained follow-up jobs, would have kept the slots full.
 - **Do the machines agree?** On 10 matched fits per machine (100 parameter comparisons per pair), each difference in posterior means was compared with the pair's combined Monte Carlo error. The two clusters, same container and seeds, gave identical results. The laptop agreed with them within Monte Carlo error, with 97 of 100 comparisons inside twice the combined error, against about 95 expected by chance.
 
-The files are in `results/full_study/` and `results/research_model/agreement_pair_tests.csv`. Models are labelled A to F and conditions by number.
+The files are in `results/full_study/` and `results/research_model/agreement_pair_tests.csv`.
+
+To rerun these checks from the repository files alone, start R in the repository root and run
+
+```r
+source("analysis/forecast_check.R")   # Step 4, uses results/full_study/fit_times_full_study.csv
+source("analysis/agreement_check.R")  # Step 5, uses results/research_model/agreement_inputs.csv
+```
+
+`fit_times_full_study.csv` has one row per fit attempt (model, condition, replication, machine, first fit or refit, fit hours, converged, timeout). It holds no estimates. `agreement_inputs.csv` has the posterior SD and bulk ESS of each matched fit, with posterior means centred across machines for each replication and parameter, which keeps every difference between machines exact. Models are labelled A to F and conditions by number.
 
 `analysis/summarise_results.R` reproduces these figures from the files in `results/`.
 
