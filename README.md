@@ -111,7 +111,7 @@ Code under the MIT licence. Result files under CC BY 4.0.
 
 ## How to cite
 
-Vocino, A. (2026). *stan-hpc-benchmark: Code, job scripts and timing data for "Where should a Bayesian simulation study run?"* [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.24968913
+Vocino, A. (2026). *stan-hpc-benchmark: Code, job scripts and timing data for "Where should a Bayesian simulation study run?"* [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.24968244
 
 ## Acknowledgements
 
