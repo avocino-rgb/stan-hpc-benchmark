@@ -1,0 +1,21 @@
+{
+  "title": "stan-hpc-benchmark: Code, job scripts and timing data for \"Where should a Bayesian simulation study run?\"",
+  "upload_type": "software",
+  "description": "Benchmark code, Slurm and PBS job scripts, and timing, forecast and agreement records comparing Bayesian model fits in R and Stan on a laptop, a university cluster and a national supercomputer. All data are simulated from fixed seeds.",
+  "creators": [
+    {
+      "name": "Vocino, Andrea",
+      "affiliation": "Deakin University",
+      "orcid": "0000-0002-5551-9059"
+    }
+  ],
+  "license": "MIT",
+  "keywords": [
+    "Bayesian",
+    "Stan",
+    "brms",
+    "high-performance computing",
+    "simulation study",
+    "benchmark"
+  ]
+}

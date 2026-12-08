@@ -2,7 +2,7 @@
 
 Benchmarking Bayesian model fits in R and Stan on a laptop, a university cluster and a national supercomputer.
 
-Andrea Vocino, Julian Vreugdenburg and Goce Mitreski. Presented at eResearch Australasia 2027.
+Andrea Vocino, Deakin University. Companion code and data for the tutorial "Where should a Bayesian simulation study run? A laptop, a university cluster and a national supercomputer compared".
 
 All data are simulated from fixed seeds. No real or personal data are used.
 
@@ -68,12 +68,12 @@ source("analysis/agreement_check.R")  # Step 5, uses results/research_model/agre
 | `container/` | How to build the software environment, and `setup_packages.R`, which installs the pinned versions. |
 | `jobs/gadi/` | PBS jobs for NCI Gadi. Setup, standard suite, and the 1, 4 and 12 fits per node packing test. |
 | `jobs/slurm/` | Slurm jobs for a university cluster. Setup, standard suite, and an array job for many independent fits. |
-| `results/standard_suite/` | Standard suite results for the three machines. |
+| `results/standard_suite/` | Standard suite results for the three machines, plus a rerun of the laptop on 8 December 2026 that confirmed its figures (linear mixed model 211.5 s against 209.8 s). |
 | `results/full_study/` | Run time of the full simulation study by machine, and by model variant on the Deakin HPC. |
 | `results/research_model/` | Seconds per fit for 10 matched fits of the research model on each machine, the packing test, the hyperthreading test, and the idle-node test. |
-| `analysis/` | Script that summarises the results. |
+| `analysis/` | `summarise_results.R` summarises the benchmark results. `forecast_check.R` and `agreement_check.R` rerun the forecast and agreement checks from the files in `results/`. |
 
-The research model itself (data generation and model code) belongs to a simulation study in progress and will be added when that study is published. The job scripts take any one-fit R script through `FIT_SCRIPT`.
+The code for the research model and for the six models in the full study is not included. The job scripts take any one-fit R script through `FIT_SCRIPT`.
 
 ## Running the standard suite
 
@@ -109,6 +109,10 @@ qsub -P ab12 -l storage=scratch/ab12 -v PROJECT=ab12 jobs/gadi/standard_suite.pb
 
 Code under the MIT licence. Result files under CC BY 4.0.
 
+## How to cite
+
+Vocino, A. (2026). *stan-hpc-benchmark: Code, job scripts and timing data for "Where should a Bayesian simulation study run?"* [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.24968281
+
 ## Acknowledgements
 
-This work used the NCI Gadi supercomputer and the Deakin University Central HPC.
+This research was undertaken with the assistance of resources and services from the National Computational Infrastructure (NCI), which is supported by the Australian Government. It also used the Deakin University Central HPC. Thanks to Goce Mitreski and Julian Vreugdenburg for helpful discussions about the benchmarks and the university cluster.
