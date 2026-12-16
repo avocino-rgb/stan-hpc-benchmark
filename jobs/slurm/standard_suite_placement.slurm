@@ -12,9 +12,9 @@
 # Same request as the November run (16 CPUs, 4 fits at once in Test 4), but
 # inside the R 4.6.1 container like every other cluster fit in the paper, and
 # logging which CPUs the job got and how many physical cores they are.
-# Submit from ~/stan_bench_lite with   sbatch bench_lite_placement.slurm
+# From the repository folder,   sbatch jobs/slurm/standard_suite_placement.slurm
 # Takes about 40 minutes. Results go to ~/stan_bench_lite/results.
-source ~/IE_Simulation/03_code/hpc/hpc_env.sh
+source jobs/slurm/env.sh
 
 placement () {
   CPUS=$(grep Cpus_allowed_list /proc/self/status | cut -f2)
@@ -27,6 +27,6 @@ placement () {
 }
 
 placement start
-$RSCRIPT ~/stan_bench_lite/bench_stan_lite.R
+$RSCRIPT R/bench_stan_lite.R
 placement end
 rm -rf "$TMPDIR"

@@ -13,9 +13,9 @@
 # Standard suite on NCI Gadi, rerun for the BRM tutorial (Dec 2026), logging
 # which CPUs the job got and how many physical cores they are.
 # Same request as the November run, one whole 48-core node.
-# Submit from ~/stan_bench_lite with   qsub bench_lite_placement_gadi.pbs
+# From the repository folder,   qsub jobs/gadi/standard_suite_placement.pbs
 # Took 23 minutes and 36 SU in November. Results go to ~/stan_bench_lite/results.
-source ~/IE_Simulation/03_code/nci/gadi_env.sh
+source jobs/gadi/env.sh
 export SLURM_CPUS_PER_TASK=$PBS_NCPUS   # the script reads its core count from here
 
 placement () {
@@ -28,5 +28,5 @@ placement () {
 }
 
 placement start
-$RSCRIPT ~/stan_bench_lite/bench_stan_lite.R
+$RSCRIPT R/bench_stan_lite.R
 placement end
